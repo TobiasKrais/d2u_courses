@@ -893,7 +893,7 @@ class Cart
                                     break;
                                 }
                             }
-                            $body .= 'Preis nach Preismodell: '. $participant_data['price']  .' (monatliches Familieneinkommen: '. $price_level_description .')<br>';
+                            $body .= 'Preis nach Preismodell: '. $participant_data['price']  .' ('. $price_level_description .')<br>';
                             $price_full = $price_full + ((float) str_replace(',', '.', str_replace('.', '', $participant_data['price'])));
                         }
 
